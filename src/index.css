@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-pranawhite text-pranatext;
+  overflow-x: hidden;
+}
+
+button, input, select, textarea {
+  @apply font-sans;
+}
